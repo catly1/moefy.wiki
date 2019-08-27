@@ -40,7 +40,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-# liked Songs
+# liked_songs
 | column name | data type | details                        |
 | ----------- | --------- | ------------------------------ |
 | id          | integer   | not null, primary key          |
@@ -49,5 +49,28 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 	• user_id references users
-	• song_id references chirps
+	• song_id references songs
 	• index on [:song_id, :user_id], unique: true
+
+# playlist
+| column name | data type | details                        |
+| ----------- | --------- | ------------------------------ |
+| id          | integer   | not null, primary key          |
+| name     | integer   | not null, indexed, foreign key |
+| author_id     | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null  
+
+	• author_id references users
+	• index on :user_id
+
+# playlist_songs (joins table)
+| column name | data type | details                        |
+| ----------- | --------- | ------------------------------ |
+| id          | integer   | not null, primary key          |
+| playlist_id     | integer   | not null, indexed, foreign key |
+| song_id     | integer   | not null, indexed, foreign key |
+
+	• playlist_id references playlists
+	• song_id references songs
+	• index on :user_id
