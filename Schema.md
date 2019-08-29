@@ -17,6 +17,8 @@
 | column name | data type | details                        |
 | ----------- | --------- | ------------------------------ |
 | id          | integer   | not null, primary key          |
+| name        | string    | not null                       |
+| song_url    | string    | not null                       |
 | album_id    | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -27,6 +29,9 @@
 | column name | data type | details                        |
 | ----------- | --------- | ------------------------------ |
 | id          | integer   | not null, primary key          |
+| name        | string    | not null                       |
+| year        | integer   | not null                       |
+| image_url   | string    | not null                       |
 | artist_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
@@ -37,6 +42,8 @@
 | column name | data type | details               |
 | ----------- | --------- | --------------------- |
 | id          | integer   | not null, primary key |
+| name        | string    | not null              |
+| image_url   | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -56,10 +63,10 @@
 | column name | data type | details                        |
 | ----------- | --------- | ------------------------------ |
 | id          | integer   | not null, primary key          |
-| name     | integer   | not null, indexed, foreign key |
-| author_id     | integer   | not null, indexed, foreign key |
+| name        | integer   | not null, indexed, foreign key |
+| author_id   | integer   | not null, indexed, foreign key |
 | created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null  
+| updated_at  | datetime  | not null                       |
 
 	• author_id references users
 	• index on :user_id
@@ -68,7 +75,7 @@
 | column name | data type | details                        |
 | ----------- | --------- | ------------------------------ |
 | id          | integer   | not null, primary key          |
-| playlist_id     | integer   | not null, indexed, foreign key |
+| playlist_id | integer   | not null, indexed, foreign key |
 | song_id     | integer   | not null, indexed, foreign key |
 
 	• playlist_id references playlists
