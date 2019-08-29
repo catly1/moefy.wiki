@@ -5,27 +5,26 @@ GET / StaticPagesController#root
 # API Endpoints
 ````
 users
-
-POST /api/users - sign up
+    POST /api/users - sign up
 
 session
-POST /api/session - log in
-DELETE /api/session - log out
+    POST /api/session - log in
+    DELETE /api/session - log out
 
 songs
-GET /api/songs/:id - return a song
+    GET /api/songs/:id - return a song
 
 album
-GET /api/albums/:id - return an album
+    GET /api/albums/:id - return an album
 
 artists
-GET /api/artists/:id - return an artist
+    GET /api/artists/:id - return an artist
 
 playlists
-GET /api/playlists/:id - return a playlist
-POST /api/playlists - create a playlist
-PATCH /api/playlists/:id - edit a playlist
-DELETE /api/playlists/:id - remove a playlist
+    GET /api/playlists/:id - return a playlist
+    POST /api/playlists - create a playlist
+    PATCH /api/playlists/:id - edit a playlist
+    DELETE /api/playlists/:id - remove a playlist
 
 
 ````
