@@ -19,11 +19,9 @@ album
 GET /api/albums/:id - return an album
 
 artists
-
 GET /api/artists/:id - return an artist
 
 playlists
-
 GET /api/playlists/:id - return a playlist
 POST /api/playlists - create a playlist
 PATCH /api/playlists/:id - edit a playlist
