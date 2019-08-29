@@ -53,11 +53,13 @@
         id: 1,
         artist_id: 1,
         title: 'Novatic',
+        image_url: "somethingfromgoogle"
       },
       2: {
         id: 2,
         artist_id: 2,
         title: 'Flippin',
+        image_url: "somethingfromgoogle"
       },
     }, 
 
@@ -65,15 +67,21 @@
       1: {
         id: 1,
         name: 'Walkure',
+        image_url: "somethingfromgoogle"
       },
       2: {
         id: 2,
         name: 'Hige',
+        image_url: "somethingfromgoogle"
       }
     },
     
   }, 
-
+    ui: {
+    },
+    errors: {
+    },
+    session: { Id: 1 }
 }
 
 ```
