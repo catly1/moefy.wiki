@@ -22,6 +22,7 @@
 | name        | string    | not null                       |
 | song_url    | string    | not null                       |
 | album_id    | integer   | not null, indexed, foreign key |
+| credits     | text      | not null                       |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 	• album_id references Album
@@ -48,6 +49,19 @@
 | image_url   | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
+
+# collaborations
+| column name | data type | details                        |
+| ----------- | --------- | ---------------------          |
+| id          | integer   | not null, primary key          |
+| song_id     | integer   | not null, indexed, foreign key |
+| artist_id   | integer   | not null, indexed, foreign key |
+| created_at  | datetime  | not null                       |
+| updated_at  | datetime  | not null                       |
+	• artist_id references Artist
+	• index on artist_id
+	• song_id references Song
+	• index on song_id
 
 # liked_songs
 | column name | data type | details                        |
