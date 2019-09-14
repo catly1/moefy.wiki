@@ -3,7 +3,7 @@ This is a Spotify Clone. It is a music streaming application that allows users t
 1. New account creation, login, and guest/demo login (9/2/2019)
     * Users can sign up, sign in, log out.
     * Users can't use certain features when not logged in.
-2. Song/Playlist CRUD
+2. Song/Playlist CRUD (9/13/2019)
     * Logged in users can listen to the songs.
     * Logged in users can save songs/playlists.
     * Logged in users can edit playlists.
